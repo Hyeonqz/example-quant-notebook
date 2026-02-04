@@ -1,0 +1,7 @@
+# IDE settings
+.idea/
+
+# Optional: common noise (kept minimal)
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
